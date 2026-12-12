@@ -123,3 +123,21 @@ if (instance_exists(obj_player))
         draw_set_valign(fa_top);
     }
 }
+
+//Damage
+
+if (instance_exists(obj_player))
+{
+    if (obj_player.damage_cooldown > 0)
+    {
+        var _alpha = (obj_player.damage_cooldown / 90) * 0.25;
+
+        draw_set_alpha(_alpha);
+        draw_set_color(c_red);
+
+        draw_rectangle(0, 0, display_get_gui_width(), display_get_gui_height(), false);
+
+        draw_set_alpha(1);
+        draw_set_color(c_white);
+    }
+}

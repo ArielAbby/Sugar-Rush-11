@@ -63,6 +63,7 @@
     {"id":{"name":"spr_boss","path":"sprites/spr_boss/spr_boss.yy",},},
     {"id":{"name":"spr_bubble","path":"sprites/spr_bubble/spr_bubble.yy",},},
     {"id":{"name":"spr_crumb","path":"sprites/spr_crumb/spr_crumb.yy",},},
+    {"id":{"name":"spr_cursor","path":"sprites/spr_cursor/spr_cursor.yy",},},
     {"id":{"name":"spr_donut","path":"sprites/spr_donut/spr_donut.yy",},},
     {"id":{"name":"spr_fry","path":"sprites/spr_fry/spr_fry.yy",},},
     {"id":{"name":"spr_gummy","path":"sprites/spr_gummy/spr_gummy.yy",},},

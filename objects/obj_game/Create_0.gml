@@ -10,6 +10,9 @@ flash_colour = c_red;
 music_id = -1;
 hitstop = 0;
 
+window_set_cursor(cr_none);
+cursor_sprite = spr_cursor;
+
 debug_god = false;
 boss_start_pct = 0.5;
 
