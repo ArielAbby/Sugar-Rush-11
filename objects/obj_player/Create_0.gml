@@ -1,7 +1,5 @@
 // Variables
 
-walk_sound_id = -1;
-
 dir_x = 0;
 dir_y = 0;
 

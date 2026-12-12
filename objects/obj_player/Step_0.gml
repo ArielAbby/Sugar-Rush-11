@@ -139,6 +139,7 @@ else if (mouse_x < x)
 }
 
 //Squash & Stretch
+
 image_xscale = facing_sign * squash;
 image_yscale = 2 - squash;
 
@@ -165,8 +166,8 @@ if ((mouse_check_button_pressed(mb_left) || rush_timer > 0) && bite_cd <= 0)
 
 	if (rush_timer > 0)
 	{
-		_bite.image_xscale = bite_scale * 3;
-		_bite.image_yscale = bite_scale * 3;
+		_bite.image_xscale = bite_scale * 2;
+		_bite.image_yscale = bite_scale * 2;
 		audio_play_sound(snd_bite_sugar, 1, false);
 	} 
 	else 
