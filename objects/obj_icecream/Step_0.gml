@@ -1,0 +1,2 @@
+//Movement
+enemiy_movement();

@@ -1,0 +1,1 @@
+music_id = audio_play_sound(mus_game, 0, true);
