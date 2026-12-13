@@ -10,6 +10,27 @@ flash_colour = c_red;
 music_id = -1;
 hitstop = 0;
 
+//Text Timer
+
+var _ui_layer = layer_get_flexpanel_node("UILayer");
+var _panel_icon = flexpanel_node_get_child(_ui_layer, "Icon");
+var _panel_timer = flexpanel_node_get_child(_panel_icon, "Timer");
+var _data = flexpanel_node_get_struct(_panel_timer);
+
+id_txt_timer = _data.layerElements[0].elementId;
+
+//Text Sugar
+
+var _panel_sugar = flexpanel_node_get_child(_panel_icon, "Sugar");
+var _data_sugar = flexpanel_node_get_struct(_panel_sugar);
+
+//Sugar Fill
+
+var _panel_fill = flexpanel_node_get_child(_panel_icon, "Sugar");
+var _data_fill = flexpanel_node_get_struct(_panel_sugar);
+
+id_txt_sugar = _data_sugar.layerElements[0].elementId;
+
 window_set_cursor(cr_none);
 cursor_sprite = spr_cursor;
 

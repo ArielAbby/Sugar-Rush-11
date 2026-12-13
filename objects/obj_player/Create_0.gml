@@ -3,6 +3,16 @@
 dir_x = 0;
 dir_y = 0;
 
+//Text Hp
+
+var _ui_layer = layer_get_flexpanel_node("UILayer");
+var _panel_icon = flexpanel_node_get_child(_ui_layer, "Icon");
+var _panel_hp = flexpanel_node_get_child(_panel_icon, "Hp");
+var _data = flexpanel_node_get_struct(_panel_hp);
+
+id_txt_hp = _data.layerElements[0].elementId;
+
+
 damage_cooldown = 0;
 slower_time = 0;
 

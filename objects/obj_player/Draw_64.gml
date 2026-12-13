@@ -1,1 +1,3 @@
-draw_text(10, 10, hp)
+//Hp UI
+
+layer_text_text(id_txt_hp, string(hp));

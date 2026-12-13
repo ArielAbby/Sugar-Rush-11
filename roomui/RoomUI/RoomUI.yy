@@ -1,0 +1,33 @@
+{
+  "$GMRoomUI":"",
+  "%Name":"RoomUI",
+  "children":[
+    {"$GMRUILayer":"v1","%Name":"UILayer","alignItems":2,"children":[
+        {"$GMRFlexPanel":"","%Name":"Icon","alignItems":2,"children":[
+            {"$GMRSpriteGraphic":"v1","%Name":"icon_player","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":true,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"icon_player","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":2.3,"scaleY":2.532258,"spriteId":{"name":"spr_icon_player","path":"sprites/spr_icon_player/spr_icon_player.yy",},"x":-680.0531,"y":451.5,},
+            {"$GMRFlexPanel":"","%Name":"Timer","alignItems":2,"children":[
+                {"$GMRTextItem":"v3","%Name":"text_timer","alignment":257,"charSpacing":0.0,"colour":4278190080,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"peppino","path":"fonts/peppino/peppino.yy",},"frameH":37.26419,"frameW":40.04074,"frozen":true,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_timer","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":2.7694228,"scaleY":3.040717,"text":"60","wrap":true,"x":818.1504,"y":-291.65408,},
+                {"$GMRSpriteGraphic":"v1","%Name":"timer","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":true,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"timer","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":3.578125,"scaleY":3.390625,"spriteId":{"name":"text_icon","path":"sprites/text_icon/text_icon.yy",},"x":862.5,"y":-225.0,},
+              ],"flexDirection":0,"height":{"unit":1,"value":100.0,},"justifyContent":1,"name":"Timer","nodeColour":4284106994,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":100.0,},},
+            {"$GMRFlexPanel":"","%Name":"Hp","alignItems":2,"children":[
+                {"$GMRTextItem":"v3","%Name":"text_hp","alignment":257,"charSpacing":0.0,"colour":4278190080,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"peppino","path":"fonts/peppino/peppino.yy",},"frameH":31.0,"frameW":31.443428,"frozen":true,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_hp","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":2.7694228,"scaleY":3.040717,"text":"1","wrap":true,"x":-562.08,"y":441.8689,},
+                {"$GMRSpriteGraphic":"v1","%Name":"hp","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":true,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"hp","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":3.109375,"scaleY":2.9375,"spriteId":{"name":"text_icon","path":"sprites/text_icon/text_icon.yy",},"x":-525.54,"y":489.0,},
+              ],"flexDirection":0,"height":{"unit":3,"value":64.0,},"justifyContent":1,"name":"Hp","nodeColour":4294068377,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":64.0,},},
+            {"$GMRFlexPanel":"","%Name":"Sugar","alignItems":2,"children":[
+                {"$GMRTextItem":"v3","%Name":"text_sugar","alignment":257,"charSpacing":0.0,"colour":4278190080,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"peppino","path":"fonts/peppino/peppino.yy",},"frameH":51.770744,"frameW":59.950237,"frozen":true,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_sugar","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":2.7694228,"scaleY":3.040717,"text":"11","wrap":true,"x":-876.083,"y":91.78992,},
+                {"$GMRSpriteGraphic":"v1","%Name":"graphic_FD31511","animationSpeed":1.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"frozen":true,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_FD31511","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":3.3958333,"scaleY":3.375,"spriteId":{"name":"icon","path":"sprites/icon/icon.yy",},"x":-807.0531,"y":189.5,},
+              ],"flexDirection":0,"height":{"unit":1,"value":100.0,},"justifyContent":1,"name":"Sugar","nodeColour":4291097160,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":100.0,},},
+          ],"flexDirection":0,"height":{"unit":1,"value":124.0,},"justifyContent":1,"layoutDirection":1,"name":"Icon","nodeColour":4294109000,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":1,"value":183.0,},},
+      ],"flexDirection":0,"gridX":32,"gridY":32,"justifyContent":1,"name":"UILayer","nodeColour":4286400754,"resourceType":"GMRUILayer","resourceVersion":"2.0",},
+  ],
+  "locked":true,
+  "name":"RoomUI",
+  "parent":{
+    "name":"Sugar Rush 11",
+    "path":"Sugar Rush 11.yyp",
+  },
+  "resourceType":"GMRoomUI",
+  "resourceVersion":"2.0",
+  "viewspaceChildren":[],
+  "visible":false,
+}
